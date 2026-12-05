@@ -119,8 +119,8 @@ conferences:
 - name: IEEE International Conference on Parallel and Distributed Systems
   acronym: ICPADS
   ranking: C
-  submission_deadline: 30.06.2026
-  notification: 15.10.2026
+  submission_deadline: 15.08.2026
+  notification: 15.09.2026
   conference_start: 22.11.2026
   conference_end: 26.11.2026
   location: Tokyo, Japan
@@ -175,8 +175,8 @@ conferences:
   ranking: Unknown
   submission_deadline: 01.12.2026
   notification: 15.01.2027
-  conference_start: 04.05.2027
-  conference_end: 07.05.2027
+  conference_start: 04.04.2027
+  conference_end: 07.04.2027
   location: Pomona, California
   website: https://www.ieeemobility.org/call-for-papers.html
 - name: International Conference on Cognitive Machine Intelligence
@@ -245,7 +245,7 @@ conferences:
 - name: International Conference on Service-Oriented Computing
   acronym: ICSOC
   ranking: A
-  submission_deadline: 21.07.2026
+  submission_deadline: 21.09.2026
   notification: 15.09.2026
   conference_start: 01.12.2026
   conference_end: 04.12.2026
@@ -353,7 +353,7 @@ conferences:
 - name: IEEE Latin American International Conference on the Internet of Things
   acronym: LC-IoT
   ranking: Unknown
-  submission_deadline: 28.11.2026
+  submission_deadline: 15.01.2027
   notification: 15.01.2027
   conference_start: 28.04.2027
   conference_end: 30.04.2027
@@ -448,7 +448,7 @@ conferences:
   conference_start: 13.10.2026
   conference_end: 16.10.2026
   location: San Jose, California, USA
-  website: https://conferences.computer.org/IC2E/2026/cfp-main.html
+  website: https://conferences.computer.org/IC2E/2026/cfp-demos-posters.html
 - name: ACM/IEEE Symposium on Edge Computing
   acronym: SEC
   ranking: Unknown
@@ -542,7 +542,7 @@ conferences:
 - name: 23rd Annual IEEE International Conference on Sensing, Communication, and Networking 2027
   acronym: SECON
   ranking: Unknown
-  submission_deadline: 30.11.2026
+  submission_deadline: 22.12.2026
   notification: 15.02.2027
   conference_start: 02.01.2026
   conference_end: 03.01.2026
