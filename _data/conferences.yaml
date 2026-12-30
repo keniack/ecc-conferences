@@ -11,12 +11,12 @@ conferences:
 - name: SmallSat Europe
   acronym: SmallSat
   ranking: Unknown
-  submission_deadline: 23.01.2027
-  notification: 20.02.2027
-  conference_start: 05.07.2027
-  conference_end: 07.07.2027
+  submission_deadline: 29.01.2027
+  notification: 05.03.2027
+  conference_start: 01.06.2027
+  conference_end: 03.06.2027
   location: Amsterdam, Netherlands
-  website: https://smallsateurope.com/call-for-papers/
+  website: https://www.smallsateurope.com/technical-program/
 - name: IEEE SPACE
   acronym: SPACE
   ranking: Unknown
@@ -51,8 +51,8 @@ conferences:
   notification: 30.11.2026
   conference_start: 06.03.2027
   conference_end: 13.03.2027
-  location: Pasadena, CA, USA
-  website: https://2026.smcit-scc.space/
+  location: Big Sky, Montana, USA
+  website: https://aeroconf.org/
 - name: IEEE International Conference on Space Computing
   acronym: SCC
   ranking: Unknown
@@ -65,21 +65,21 @@ conferences:
 - name: IEEE International Conference on eScience
   acronym: eScience
   ranking: Unknown
-  submission_deadline: 18.05.2026
-  notification: 27.07.2026
-  conference_start: 28.09.2026
-  conference_end: 02.10.2026
-  location: Naples, Italy
-  website: https://www.escience-conference.org/2026/call-for-papers
+  submission_deadline: TBA
+  notification: TBA
+  conference_start: 28.09.2027
+  conference_end: 01.10.2027
+  location: Anchorage, Alaska, USA
+  website: https://www.escience-conference.org/2027/
 - name: IEEE International Conference on Autonomic Computing and Self-Organizing Systems
   acronym: ACSOS
   ranking: Unknown
-  submission_deadline: 01.05.2026
-  notification: 15.06.2026
-  conference_start: 07.09.2026
-  conference_end: 11.09.2026
-  location: Cesena, Italy
-  website: https://2026.acsos.org/
+  submission_deadline: TBA
+  notification: TBA
+  conference_start: 27.09.2027
+  conference_end: 01.10.2027
+  location: Bogota, Colombia
+  website: https://2027.acsos.org/
 - name: IEEE International Conference on Omni-Layer Intelligent Systems
   acronym: COINS
   ranking: Unknown
@@ -92,12 +92,12 @@ conferences:
 - name: IEEE Symposium on Computers and Communications
   acronym: ISCC
   ranking: C
-  submission_deadline: 01.02.2026
-  notification: 07.05.2026
-  conference_start: 23.06.2026
-  conference_end: 26.06.2026
-  location: Algarve, Portugal
-  website: https://ieee-iscc.computer.org/2026/
+  submission_deadline: 01.02.2027
+  notification: 20.03.2027
+  conference_start: 22.06.2027
+  conference_end: 25.06.2027
+  location: Argostoli, Kefalonia, Greece
+  website: https://ieee-iscc.computer.org/2027/
 - name: IEEE International Conference on Synergies in Next-Generation Cyber-Physical Systems
   acronym: SNGC
   ranking: Unknown
@@ -110,8 +110,8 @@ conferences:
 - name: IEEE International Conference on Fog and Edge Computing
   acronym: ICFEC
   ranking: Unknown
-  submission_deadline: 20.12.2026
-  notification: 23.02.2027
+  submission_deadline: 17.01.2027
+  notification: 10.02.2027
   conference_start: 24.05.2027
   conference_end: 27.05.2027
   location: Dallas-Fort Worth, Texas
@@ -128,8 +128,8 @@ conferences:
 - name: ACM Symposium On Applied Computing
   acronym: ACM SAC
   ranking: B
-  submission_deadline: 02.10.2026
-  notification: 21.11.2026
+  submission_deadline: 16.10.2026
+  notification: 20.11.2026
   conference_start: 05.04.2027
   conference_end: 09.04.2027
   location: Gwangju, South Korea
@@ -155,12 +155,12 @@ conferences:
 - name: IEEE/ACM International Symposium on Quality of Service
   acronym: IWQoS
   ranking: B
-  submission_deadline: 23.02.2026
-  notification: 30.04.2026
-  conference_start: 29.06.2026
-  conference_end: 02.07.2026
-  location: Dubai, United Arab Emirates
-  website: https://iwqos2026.ieee-iwqos.org/call-papers
+  submission_deadline: 01.02.2027
+  notification: 01.04.2027
+  conference_start: 07.06.2027
+  conference_end: 09.06.2027
+  location: Atlanta, GA, USA
+  website: https://iwqos2027.ieee-iwqos.org/
 - name: IEEE International Symposium on Workload Characterization
   acronym: IISWC
   ranking: Unknown
@@ -173,7 +173,7 @@ conferences:
 - name: 'International Conference on Mobility: Operations, Services, and Technologies'
   acronym: MOST
   ranking: Unknown
-  submission_deadline: 01.12.2026
+  submission_deadline: 08.12.2026
   notification: 15.01.2027
   conference_start: 04.04.2027
   conference_end: 07.04.2027
@@ -191,53 +191,53 @@ conferences:
 - name: International Conference on Federated Learning Technologies and Applications
   acronym: FLTA
   ranking: Unknown
-  submission_deadline: 05.08.2026
-  notification: 29.07.2026
-  conference_start: 27.10.2026
-  conference_end: 30.10.2026
-  location: Paris, France
-  website: https://flta-conference.org/flta-2026/
+  submission_deadline: TBA
+  notification: TBA
+  conference_start: 19.10.2027
+  conference_end: 22.10.2027
+  location: Alicante, Spain
+  website: https://flta-conference.org/flta-2027/
 - name: International Conference on Dependable Systems and Their Applications
   acronym: DSA
   ranking: Unknown
-  submission_deadline: 10.10.2026
-  notification: 01.11.2026
-  conference_start: 28.11.2026
-  conference_end: 29.11.2026
-  location: Xiamen, China
-  website: https://dsa26.techconf.org/submission
+  submission_deadline: 08.08.2027
+  notification: 05.09.2027
+  conference_start: 02.10.2027
+  conference_end: 03.10.2027
+  location: Istanbul, Turkey
+  website: https://dsa27.techconf.org/
 - name: International Conference on Service-Oriented System Engineering
   acronym: SOSE
   ranking: Unknown
-  submission_deadline: 21.04.2026
-  notification: 20.05.2026
-  conference_start: 27.07.2026
-  conference_end: 30.07.2026
-  location: Fukuoka, Japan
-  website: https://cisose.fit.ac.jp/sose/
+  submission_deadline: 01.02.2027
+  notification: 15.04.2027
+  conference_start: 08.06.2027
+  conference_end: 11.06.2027
+  location: Oxford, UK
+  website: https://ieee-cisose-congress.org/2027/sose/call-for-papers/
 - name: International Conference on Computer Communications and Networks
   acronym: IC3N
   ranking: B
-  submission_deadline: 13.03.2026
-  notification: 24.04.2026
-  conference_start: 27.07.2026
-  conference_end: 30.07.2026
-  location: Honolulu, Hawaii
-  website: http://www.icccn.org/ICCCN26/index.html
+  submission_deadline: 19.02.2027
+  notification: 16.04.2027
+  conference_start: 12.07.2027
+  conference_end: 15.07.2027
+  location: Rome, Italy
+  website: https://www.icccn.org/ICCCN27/call-for-papers/index.html
 - name: International Conference on Cluster Computing
   acronym: Cluster
   ranking: B
-  submission_deadline: 02.05.2026
-  notification: 04.07.2026
-  conference_start: 22.09.2026
-  conference_end: 25.09.2026
-  location: Alexandria, Virginia, United States of America
-  website: https://clustercomp.org/2026/
+  submission_deadline: TBA
+  notification: TBA
+  conference_start: 21.09.2027
+  conference_end: 24.09.2027
+  location: Rennes, France
+  website: https://clustercomp.org/2027/
 - name: International Conference on Distributed Computing in Smart Systems and the Internet of Things
   acronym: DCOSS-IoT
   ranking: B
   submission_deadline: 27.01.2027
-  notification: 08.05.2027
+  notification: 28.03.2027
   conference_start: 21.06.2027
   conference_end: 23.06.2027
   location: Montreal, Canada
@@ -245,26 +245,26 @@ conferences:
 - name: International Conference on Service-Oriented Computing
   acronym: ICSOC
   ranking: A
-  submission_deadline: 21.09.2026
-  notification: 15.09.2026
-  conference_start: 01.12.2026
-  conference_end: 04.12.2026
-  location: Lodz, Poland
-  website: https://icsoc2026.it.p.lodz.pl/
+  submission_deadline: 11.06.2027
+  notification: TBA
+  conference_start: 12.10.2027
+  conference_end: 15.10.2027
+  location: Montreal, Canada
+  website: https://www.linkedin.com/posts/ali-ouni-21097b13_icsoc2027-servicecomputing-softwareengineering-activity-7536802773317890048-wFNB
 - name: IEEE Conference on Local Computer Networks
   acronym: LCN
   ranking: C
   submission_deadline: 02.05.2027
-  notification: 29.06.2026
-  conference_start: 07.10.2026
-  conference_end: 09.10.2026
-  location: Coimbra, Portugal
-  website: https://www.ieeelcn.org/Author_CfP.html
+  notification: 11.07.2027
+  conference_start: 18.10.2027
+  conference_end: 21.10.2027
+  location: Daytona Beach, Florida, USA
+  website: https://www.ieeelcn.org/
 - name: ACM International Conference on Performance Engineering
   acronym: ICPE
   ranking: B
-  submission_deadline: 10.11.2026
-  notification: 19.01.2027
+  submission_deadline: 23.11.2026
+  notification: 25.01.2027
   conference_start: 24.05.2027
   conference_end: 28.05.2027
   location: Gothenburg, Sweden
@@ -272,12 +272,12 @@ conferences:
 - name: ACM International Symposium on High Performance Distributed Computing
   acronym: HPDC
   ranking: A
-  submission_deadline: 05.02.2026
-  notification: 31.03.2026
-  conference_start: 13.07.2026
-  conference_end: 16.07.2026
-  location: Cleveland, OH, USA
-  website: https://hpdc.sci.utah.edu/2026/
+  submission_deadline: 18.01.2027
+  notification: 30.03.2027
+  conference_start: 07.06.2027
+  conference_end: 10.06.2027
+  location: Atlanta, GA, USA
+  website: https://hpdc.sci.utah.edu/2027/
 - name: International Conference on Cloud Computing Technology and Science
   acronym: CloudCom
   ranking: C
@@ -290,8 +290,8 @@ conferences:
 - name: IEEE International Symposium on Real-Time Distributed Computing
   acronym: ISORC
   ranking: C
-  submission_deadline: 15.10.2026
-  notification: 01.12.2026
+  submission_deadline: 20.11.2026
+  notification: 15.01.2027
   conference_start: 07.04.2027
   conference_end: 09.04.2027
   location: IIT Ropar, India
@@ -303,7 +303,7 @@ conferences:
   notification: 02.02.2027
   conference_start: 01.06.2027
   conference_end: 05.06.2027
-  location: Seatle, USA
+  location: Seattle, USA
   website: https://www.ipdps.org
 - name: IEEE International Conference on Pervasive Computing and Communications
   acronym: PERCOM
@@ -317,17 +317,17 @@ conferences:
 - name: International Conference on Distributed Computing Systems
   acronym: ICDCS
   ranking: A
-  submission_deadline: 21.01.2027
-  notification: 27.04.2027
+  submission_deadline: 13.01.2027
+  notification: 18.04.2027
   conference_start: 05.07.2027
   conference_end: 08.07.2027
   location: Melbourne, Australia
-  website: https://icdcs2027.icdcs.org/
+  website: https://icdcs2027.icdcs.org/calls/call-for-research-papers/
 - name: IEEE BigComp
   acronym: BigComp
   ranking: Unknown
-  submission_deadline: 16.10.2026
-  notification: 30.11.2026
+  submission_deadline: 30.10.2026
+  notification: 07.12.2026
   conference_start: 25.01.2027
   conference_end: 28.01.2027
   location: Fukuoka, Japan
@@ -335,12 +335,12 @@ conferences:
 - name: International Conference on Smart Computing
   acronym: SmartComp
   ranking: B
-  submission_deadline: 16.02.2026
-  notification: 15.04.2026
-  conference_start: 22.06.2026
-  conference_end: 25.06.2026
-  location: Messina, Italy
-  website: https://portale2.unime.it/smartcomp2026/cfp/
+  submission_deadline: 25.01.2027
+  notification: 08.04.2027
+  conference_start: 14.06.2027
+  conference_end: 17.06.2027
+  location: Boca Raton, Florida, USA
+  website: https://smartcomp2027.org/
 - name: ACM International Conference on the Internet of Things
   acronym: IoT
   ranking: Unknown
@@ -353,7 +353,7 @@ conferences:
 - name: IEEE Latin American International Conference on the Internet of Things
   acronym: LC-IoT
   ranking: Unknown
-  submission_deadline: 28.11.2026
+  submission_deadline: 20.12.2026
   notification: 15.01.2027
   conference_start: 28.04.2027
   conference_end: 30.04.2027
@@ -371,12 +371,12 @@ conferences:
 - name: ACM/IFIP/USENIX International Middleware Conference
   acronym: MIDDLEWARE
   ranking: A
-  submission_deadline: 05.06.2026
-  notification: 28.08.2026
-  conference_start: 14.12.2026
-  conference_end: 18.12.2026
-  location: Universitat Rovira i Virgili, Tarragona, Spain
-  website: https://middleware-conf.github.io/2026/
+  submission_deadline: 04.06.2027
+  notification: 13.09.2027
+  conference_start: 13.12.2027
+  conference_end: 17.12.2027
+  location: Kyoto, Japan
+  website: https://middleware-conf.github.io/2027/call-for-papers/
 - name: IEEE COMPSAC Symposium on Smart IoT Systems & Applications (SIoT)
   acronym: COMPSAC
   ranking: B
@@ -399,29 +399,29 @@ conferences:
   acronym: EuroSys
   ranking: A
   submission_deadline: 24.09.2026
-  notification: 30.01.2027
+  notification: 29.01.2027
   conference_start: 19.04.2027
-  conference_end: 23.04.2027
+  conference_end: 22.04.2027
   location: Rabat, Morocco
   website: https://2027.eurosys.org/
 - name: IEEE Services
   acronym: Services
   ranking: A/B
-  submission_deadline: 22.03.2027
+  submission_deadline: 03.03.2027
   notification: 10.05.2027
-  conference_start: 13.07.2027
-  conference_end: 18.07.2027
+  conference_start: 05.07.2027
+  conference_end: 09.07.2027
   location: Abu Dhabi, United Arab Emirates
   website: https://services.conferences.computer.org/2027/
 - name: ACM International Conference on Architectural Support for Programming Languages and Operating Systems
   acronym: ASPLOS
   ranking: A*
-  submission_deadline: 20.09.2026
-  notification: 04.12.2026
-  conference_start: 22.03.2026
-  conference_end: 26.03.2026
-  location: Crete, Greece
-  website: https://www.asplos-conference.org/call-for-papers-asplos27/
+  submission_deadline: 09.09.2026
+  notification: 21.12.2026
+  conference_start: 11.04.2027
+  conference_end: 15.04.2027
+  location: Heraklion, Crete, Greece
+  website: https://www.asplos-conference.org/asplos2027/cfp/
 - name: European conference on parallel and distributed processing
   acronym: Euro-Par
   ranking: B
@@ -443,21 +443,21 @@ conferences:
 - name: IEEE International Conference on Cloud Engineering
   acronym: IC2E
   ranking: Unknown
-  submission_deadline: 15.05.2026
-  notification: 14.07.2026
-  conference_start: 13.10.2026
-  conference_end: 16.10.2026
-  location: San Jose, California, USA
-  website: https://conferences.computer.org/IC2E/2026/cfp-demos-posters.html
+  submission_deadline: 23.04.2027
+  notification: 19.06.2027
+  conference_start: 28.09.2027
+  conference_end: 01.10.2027
+  location: Hannover, Germany
+  website: https://conferences.computer.org/IC2E/2027/
 - name: ACM/IEEE Symposium on Edge Computing
   acronym: SEC
   ranking: Unknown
-  submission_deadline: 01.05.2026
-  notification: 29.07.2026
-  conference_start: 13.10.2026
-  conference_end: 16.10.2026
-  location: Santa Clara, California, USA
-  website: https://acm-ieee-sec.org/2026/
+  submission_deadline: TBA
+  notification: TBA
+  conference_start: 07.12.2027
+  conference_end: 10.12.2027
+  location: TBD
+  website: https://acm-ieee-sec.org/2027/
 - name: ACM International Conference on Distributed and Event-based Systems
   acronym: DEBS
   ranking: Unknown
@@ -533,10 +533,10 @@ conferences:
 - name: International Symposium on Cluster, Cloud, and Internet Computing
   acronym: CCGrid
   ranking: B
-  submission_deadline: 15.12.2027
-  notification: 10.02.2027
-  conference_start: 17.05.2027
-  conference_end: 20.05.2027
+  submission_deadline: 08.12.2026
+  notification: 01.02.2027
+  conference_start: 24.05.2027
+  conference_end: 27.05.2027
   location: Dallas-Fort Worth, Texas, USA
   website: https://hpcclab.org/ccgrid27/#call-for-papers
 - name: 23rd Annual IEEE International Conference on Sensing, Communication, and Networking 2027
@@ -544,7 +544,106 @@ conferences:
   ranking: Unknown
   submission_deadline: 26.12.2026
   notification: 15.02.2027
-  conference_start: 02.01.2026
-  conference_end: 03.01.2026
-  location: TBD
+  conference_start: 05.05.2027
+  conference_end: 07.05.2027
+  location: Lisbon, Portugal
   website: https://secon2027.ieee-secon.org/call-papers
+- name: ACM SIGMETRICS Conference on Measurement and Modeling of Computer Systems
+  acronym: SIGMETRICS
+  ranking: Unknown
+  submission_deadline: 11.01.2027
+  notification: 10.03.2027
+  conference_start: 07.06.2027
+  conference_end: 10.06.2027
+  location: Atlanta, GA, USA
+  website: https://sigmetrics.org/sigmetrics2027/pages/cfp.html
+- name: ACM SIGOPS Annual Technical Conference
+  acronym: ATC
+  ranking: A
+  submission_deadline: 19.01.2027
+  notification: 27.04.2027
+  conference_start: 28.06.2027
+  conference_end: 01.07.2027
+  location: Rennes, France
+  website: https://atc.sigops.org/2027/call-for-papers/
+- name: ACM SIGOPS Workshop on Hot Topics in Operating Systems
+  acronym: HotOS
+  ranking: Unknown
+  submission_deadline: 01.02.2027
+  notification: 09.04.2027
+  conference_start: 24.05.2027
+  conference_end: 26.05.2027
+  location: Burghausen, Germany
+  website: https://sigops.org/s/conferences/hotos/2027/
+- name: USENIX Conference on File and Storage Technologies
+  acronym: FAST
+  ranking: Unknown
+  submission_deadline: 16.03.2027
+  notification: 03.06.2027
+  conference_start: 28.02.2028
+  conference_end: 01.03.2028
+  location: Seattle, WA, USA
+  website: https://www.usenix.org/conference/fast28/call-for-papers
+- name: International Conference for High Performance Computing, Networking, Storage, and Analysis
+  acronym: SC
+  ranking: A
+  submission_deadline: 01.04.2027
+  notification: 01.07.2027
+  conference_start: 14.11.2027
+  conference_end: 19.11.2027
+  location: Denver, CO, USA
+  website: https://sc27.supercomputing.org/program/papers/
+- name: International Conference on emerging Networking EXperiments and Technologies
+  acronym: CoNEXT
+  ranking: Unknown
+  submission_deadline: 04.06.2027
+  notification: 10.09.2027
+  conference_start: 06.12.2027
+  conference_end: 09.12.2027
+  location: Rio de Janeiro, Brazil
+  website: https://conferences.sigcomm.org/co-next/2027/#!/cfp
+- name: USENIX Symposium on Operating Systems Design and Implementation
+  acronym: OSDI
+  ranking: A*
+  submission_deadline: 08.12.2026
+  notification: 16.03.2027
+  conference_start: 07.07.2027
+  conference_end: 09.07.2027
+  location: Baltimore, MD, USA
+  website: https://www.usenix.org/conference/osdi27/call-for-papers
+- name: USENIX Symposium on Networked Systems Design and Implementation
+  acronym: NSDI
+  ranking: A
+  submission_deadline: 17.09.2026
+  notification: 08.12.2026
+  conference_start: 11.05.2027
+  conference_end: 13.05.2027
+  location: Providence, RI, USA
+  website: https://www.usenix.org/conference/nsdi27/call-for-papers
+- name: ACM International Conference on Supercomputing
+  acronym: ICS
+  ranking: A
+  submission_deadline: 07.12.2026
+  notification: 12.03.2027
+  conference_start: 05.06.2027
+  conference_end: 11.06.2027
+  location: Atlanta, GA, USA
+  website: https://klab-ai3.github.io/ics2027/calls-cfp.html
+- name: Conference on Machine Learning and Systems
+  acronym: MLSys
+  ranking: Unknown
+  submission_deadline: 30.10.2026
+  notification: 16.03.2027
+  conference_start: 21.06.2027
+  conference_end: 25.06.2027
+  location: Bellevue, WA, USA
+  website: https://mlsys.org/2027/calls/papers
+- name: ACM Special Interest Group on Data Communication Conference
+  acronym: SIGCOMM
+  ranking: Unknown
+  submission_deadline: 02.02.2027
+  notification: TBA
+  conference_start: 08.08.2027
+  conference_end: 12.08.2027
+  location: Bangkok, Thailand
+  website: https://conferences.sigcomm.org/sigcomm/2027/

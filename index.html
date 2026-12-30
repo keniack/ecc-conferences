@@ -535,12 +535,20 @@
             }
         };
 
+        function hasDate(dateString) {
+            return /^\d{1,2}\.\d{1,2}\.\d{4}$/.test(dateString);
+        }
+
         function parseDate(dateString) {
             const [day, month, year] = dateString.split(".").map(Number);
             return new Date(year, month - 1, day);
         }
 
         function formatDate(dateString) {
+            if (!hasDate(dateString)) {
+                return "TBA";
+            }
+
             const [day, month, year] = dateString.split(".");
             const date = new Date(Number(year), Number(month) - 1, Number(day));
             return new Intl.DateTimeFormat("en", {
@@ -558,7 +566,30 @@
             return Math.ceil((submissionDate - today) / (1000 * 60 * 60 * 24));
         }
 
+        // Conferences without a deadline stay in the upcoming list until they end.
+        function isUpcomingConference(conference) {
+            const reference = hasDate(conference.submission_deadline)
+                ? conference.submission_deadline
+                : conference.conference_end;
+            return !hasDate(reference) || getDaysToSubmission(reference) >= 0;
+        }
+
+        function compareBySubmissionDeadline(left, right) {
+            const leftHasDate = hasDate(left.submission_deadline);
+            const rightHasDate = hasDate(right.submission_deadline);
+
+            if (leftHasDate && rightHasDate) {
+                return parseDate(left.submission_deadline) - parseDate(right.submission_deadline);
+            }
+
+            return Number(rightHasDate) - Number(leftHasDate);
+        }
+
         function getStatusLabel(daysToSubmission, isUpcoming) {
+            if (Number.isNaN(daysToSubmission)) {
+                return "Deadline TBA";
+            }
+
             if (!isUpcoming) {
                 const daysAgo = Math.abs(daysToSubmission);
                 return daysAgo === 1 ? "1 day ago" : `${daysAgo} days ago`;
@@ -709,13 +740,11 @@
         }
 
         function renderPage() {
-            const sortedConferences = [...conferences].sort((left, right) => {
-                return parseDate(left.submission_deadline) - parseDate(right.submission_deadline);
-            });
+            const sortedConferences = [...conferences].sort(compareBySubmissionDeadline);
 
             const filteredConferences = sortedConferences.filter(conferenceMatchesFilters);
-            const upcoming = filteredConferences.filter((conference) => getDaysToSubmission(conference.submission_deadline) >= 0);
-            const past = filteredConferences.filter((conference) => getDaysToSubmission(conference.submission_deadline) < 0).reverse();
+            const upcoming = filteredConferences.filter(isUpcomingConference);
+            const past = filteredConferences.filter((conference) => !isUpcomingConference(conference)).reverse();
 
             renderList("upcoming-conferences", upcoming, true);
             renderList("past-conferences", past, false);
